@@ -3,7 +3,7 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.github.entertainmentoi.studio",
+      "package_name": "io.github.entertainmentoi.made3dstudio",
       "sha256_cert_fingerprints": [
         "FF:77:D2:EC:1A:B8:33:19:74:1E:5E:CE:BF:58:42:67:BC:E2:13:4D:88:4F:04:40:46:9B:44:B9:A1:64:D3:10"
       ]
